@@ -16,14 +16,14 @@
   </url>
   <url>
     <loc>https://pratiquesetpratiques.github.io/fr/numeros.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://pratiquesetpratiques.github.io/fr/numeros.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://pratiquesetpratiques.github.io/en/numeros.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pratiquesetpratiques.github.io/en/numeros.html" />
   </url>
   <url>
     <loc>https://pratiquesetpratiques.github.io/en/numeros.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://pratiquesetpratiques.github.io/en/numeros.html" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://pratiquesetpratiques.github.io/fr/numeros.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pratiquesetpratiques.github.io/en/numeros.html" />
@@ -140,5 +140,19 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://pratiquesetpratiques.github.io/fr/praticien/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://pratiquesetpratiques.github.io/en/practitioner/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pratiquesetpratiques.github.io/en/practitioner/" />
+  </url>
+  <url>
+    <loc>https://pratiquesetpratiques.github.io/fr/edition-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pratiquesetpratiques.github.io/fr/edition-2026.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pratiquesetpratiques.github.io/en/edition-2026.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pratiquesetpratiques.github.io/en/edition-2026.html" />
+  </url>
+  <url>
+    <loc>https://pratiquesetpratiques.github.io/en/edition-2026.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://pratiquesetpratiques.github.io/fr/edition-2026.html" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://pratiquesetpratiques.github.io/en/edition-2026.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pratiquesetpratiques.github.io/en/edition-2026.html" />
   </url>
 </urlset>
