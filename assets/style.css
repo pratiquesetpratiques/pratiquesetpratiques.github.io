@@ -1655,3 +1655,21 @@ main p .mix-4 .f4 {
   text-decoration: underline;
   text-decoration-color: currentColor;
 }
+
+/* Article notices: keep the download icon with its label. */
+.pdf-download {
+  white-space: nowrap;
+}
+
+.pdf-download svg {
+  vertical-align: -0.12em;
+  stroke: var(--baw-blue);
+}
+
+.gbd-ref .pdf-download svg {
+  stroke: #0a84ff;
+}
+
+.leas-ref .pdf-download svg {
+  stroke: #ff453a;
+}
