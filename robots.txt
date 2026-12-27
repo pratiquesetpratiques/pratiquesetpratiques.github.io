@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://pratiquesetpratiques.github.io/sitemap.xml
 Sitemap: https://pratiquesetpratiques.github.io/sitemap-articles.txt
+Sitemap: https://pratiquesetpratiques.github.io/sitemap-pdf.txt
